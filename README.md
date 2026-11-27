@@ -104,6 +104,6 @@ erDiagram
 ### Relacions principals:
 * **1:N (`users` → `favorite_chargers` ← `charging_stations`):** Permet als conductors registrats guardar fins a 10 punts de recàrrega habituals.
 * **1:N (`users` → `charger_reports` ← `charging_stations`):** Gestiona els avisos d'avaria o ocupació enviats pels usuaris i la seua posterior validació per part d'un gestor (`reviewed_by`).
-* **1:N (`users` → `api_keys`):** Assigna claus d'accés personalitzades per a consumir l'API pública amb un límit ampliat (120 req/min).
+* **1:N (`users` → `api_keys`):** Assigna claus d'accés personalitzades per a consumir l'API pública amb un límit ampliat .
 * **Taules independents (`traffic_incidents`, `weather_observations`):** S'actualitzen periòdicament mitjançant tasques programades (*Cron*) sense bloquejar les consultes dels usuaris.
 
